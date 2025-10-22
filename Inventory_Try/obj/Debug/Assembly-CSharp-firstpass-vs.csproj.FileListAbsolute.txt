@@ -1,0 +1,12 @@
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\Temp\bin\Debug\Assembly-CSharp-firstpass.dll
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\Temp\bin\Debug\Assembly-CSharp-firstpass.pdb
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\Temp\bin\Debug\UnityEditor.dll
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\Temp\bin\Debug\UnityEngine.dll
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\Temp\bin\Debug\UnityEngine.UI.dll
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\Temp\bin\Debug\Mono.Cecil.dll
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\Temp\bin\Debug\nunit.framework.dll
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\Temp\bin\Debug\Unity.DataContract.dll
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\Temp\bin\Debug\ICSharpCode.NRefactory.dll
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\obj\Debug\Assembly-CSharp-firstpass-vs.csprojResolveAssemblyReference.cache
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\obj\Debug\Assembly-CSharp-firstpass.dll
+C:\Users\Surface8-1\OneDrive\Unity Workspace\JustTrys\Inventory_Try\obj\Debug\Assembly-CSharp-firstpass.pdb

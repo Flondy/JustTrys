@@ -1,0 +1,45 @@
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2008
+
+Project("{971B615E-81E4-B000-596F-3E98F5D9A109}") = "OculusMobile_Imp_Try", "Assembly-CSharp.csproj", "{E444E4DC-AF23-B721-CA0C-9E346CE6C58F}"
+EndProject
+Project("{971B615E-81E4-B000-596F-3E98F5D9A109}") = "OculusMobile_Imp_Try", "Assembly-CSharp-Editor.csproj", "{31AB091B-D8B1-A797-3062-E212D9FCB88E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E444E4DC-AF23-B721-CA0C-9E346CE6C58F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E444E4DC-AF23-B721-CA0C-9E346CE6C58F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E444E4DC-AF23-B721-CA0C-9E346CE6C58F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E444E4DC-AF23-B721-CA0C-9E346CE6C58F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31AB091B-D8B1-A797-3062-E212D9FCB88E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31AB091B-D8B1-A797-3062-E212D9FCB88E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31AB091B-D8B1-A797-3062-E212D9FCB88E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31AB091B-D8B1-A797-3062-E212D9FCB88E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+		GlobalSection(MonoDevelopProperties) = preSolution
+		StartupItem = Assembly-CSharp.csproj
+		Policies = $0
+		$0.TextStylePolicy = $1
+		$1.inheritsSet = null
+		$1.scope = text/x-csharp
+		$0.CSharpFormattingPolicy = $2
+		$2.inheritsSet = Mono
+		$2.inheritsScope = text/x-csharp
+		$2.scope = text/x-csharp
+		$0.TextStylePolicy = $3
+		$3.FileWidth = 120
+		$3.TabWidth = 4
+		$3.EolMarker = Unix
+		$3.inheritsSet = Mono
+		$3.inheritsScope = text/plain
+		$3.scope = text/plain
+	EndGlobalSection
+
+EndGlobal
